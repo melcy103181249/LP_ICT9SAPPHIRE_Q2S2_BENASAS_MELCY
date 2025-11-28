@@ -1,0 +1,205 @@
+<!DOCTYPE html> 
+   
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Contact Us</title>
+
+    <style>
+        body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("DSC06616.jpg.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3f3f3;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 40px;
+        }
+
+        /* LEFT COLUMN */
+        .office-hours {
+            width: 40%;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .office-hours h2 {
+            text-align: left;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #004aad;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #dcdcdc;
+        }
+
+        /* RIGHT COLUMN */
+        .contact-form {
+            width: 60%;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-form h2 {
+            margin-bottom: 15px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 12px 20px;
+            background: #004aad;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        button:hover {
+            background: #00337a;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 800px) {
+            .container {
+                flex-direction: column;
+            }
+            .office-hours, .contact-form {
+                width: 100%;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- LEFT COLUMN -->
+        <div class="office-hours">
+            <h2>OBMC Office Hours</h2>
+
+            <table>
+                <tr>
+                    <th>Day</th>
+                    <th>Office Hours</th>
+                    <th>Department</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>8:00 AM - 4:00 PM</td>
+                    <td>Registrar’s Office</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>8:00 AM - 4:00 PM</td>
+                    <td>Accounting Office</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>8:00 AM - 4:00 PM</td>
+                    <td>Guidance Office</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>8:00 AM - 4:00 PM</td>
+                    <td>Principal’s Office</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>8:00 AM - 3:00 PM</td>
+                    <td>Admin’s Office</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="contact-form">
+            <h2>Contact Us</h2>
+
+            <form>
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Subject</label>
+                    <input type="text" placeholder="Subject" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Message</label>
+                    <textarea placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
